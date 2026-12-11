@@ -30,6 +30,7 @@ on:
 permissions:
   contents: write
   issues: write
+  pull-requests: write
 
 concurrency:
   group: recheck
@@ -39,6 +40,11 @@ jobs:
   recheck:
     runs-on: ubuntu-latest
     timeout-minutes: 50
+    # Job level so a step can test whether the key exists. A secret cannot be
+    # read in an `if:` directly, and the mechanical checks must keep running
+    # whether or not the model half is switched on.
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
     steps:
       - uses: actions/checkout@v4
 
@@ -88,3 +94,38 @@ jobs:
               body,
               labels: ['recheck'],
             });
+
+      # Claude reads the flagged pages and proposes the corrected values. This
+      # is the part a model is for: recheck.py can tell that a deadline moved,
+      # only a read of the page can say what it moved to.
+      #
+      # Skipped silently when no key is set, so the mechanical checks above keep
+      # running whether or not this half is switched on.
+      - name: Propose corrections from the source pages
+        id: propose
+        if: env.ANTHROPIC_API_KEY != ''
+        env:
+          PROPOSE_MODEL: ${{ vars.PROPOSE_MODEL || 'claude-sonnet-5-5' }}
+        run: |
+          python3 propose.py --limit 40
+          echo "count=$(python3 -c "import json;print(json.load(open('data/proposals.json'))['with_changes'])")" >> "$GITHUB_OUTPUT"
+
+      - name: Apply them on a branch and open a pull request
+        if: steps.propose.outputs.count != '' && steps.propose.outputs.count != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          BRANCH="recheck/$(date -u +%Y-%m-%d)"
+          git config user.name  "pave-recheck"
+          git config user.email "noreply@pavetheway.ai"
+          git checkout -b "$BRANCH"
+          python3 apply_proposals.py --write --body pr.md
+          python3 build_gate.py
+          python3 check_claims.py
+          git add -A
+          git commit -m "recheck: $(date -u +%Y-%m-%d) proposed corrections from source pages"
+          git push -u origin "$BRANCH"
+          gh pr create \
+            --title "Data corrections $(date -u +%Y-%m-%d): ${{ steps.propose.outputs.count }} record(s)" \
+            --body-file pr.md \
+            --label recheck
