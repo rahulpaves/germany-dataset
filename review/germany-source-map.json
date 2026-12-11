@@ -1,0 +1,1682 @@
+{
+ "generated": "2026-12-11",
+ "sources": 92,
+ "programmes": 80,
+ "chain_steps": 21,
+ "rows": [
+  {
+   "url": "https://india.diplo.de/in-en/service/2756350-2756350",
+   "page_type": "Visa or application step",
+   "backs": [
+    "Germany application chain, step 6: Language certificate - C1 for the visa, not B2",
+    "Germany application chain, step 10: Admission decision (Zulassungsbescheid)",
+    "Germany application chain, step 12: Health insurance from the date of arrival"
+   ],
+   "datapoints": "Visa and application route",
+   "quote": "If you intend to enter degree studies (Bachelor or Master) right away, generally the required level of knowledge is C1, regardless if the studies are in German or English.",
+   "checked": "14 September 2026",
+   "refs": [
+    "chain-6",
+    "chain-10",
+    "chain-12"
+   ],
+   "records": 3,
+   "example_record": "chain-6",
+   "backs_example": "Germany application chain, step 6: Language certificate - C1 for the visa, not B2",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://aps-india.de/faqs/",
+   "page_type": "Visa or application step",
+   "backs": [
+    "Germany application chain, step 1: Check the qualification is recognised (anabin / ZAB)",
+    "Germany application chain, step 3: TestAS only if a university actually asks for it"
+   ],
+   "datapoints": "Visa and application route",
+   "quote": "APS India applies the evaluation criteria relevant for access to German higher education, including the criteria published in anabin.",
+   "checked": "14 September 2026",
+   "refs": [
+    "chain-1",
+    "chain-3"
+   ],
+   "records": 2,
+   "example_record": "chain-1",
+   "backs_example": "Germany application chain, step 1: Check the qualification is recognised (anabin / ZAB)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://berlin.bard.edu/",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Bard College Berlin, Economics, Politics and Social Thought (BA)",
+    "Bard College Berlin, Humanities, The Arts and Social Thought (BA)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-001",
+    "DE-002"
+   ],
+   "records": 2,
+   "example_record": "DE-001",
+   "backs_example": "Bard College Berlin, Economics, Politics and Social Thought (BA)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://service.berlin.de/dienstleistung/305244/en/",
+   "page_type": "Visa or application step",
+   "backs": [
+    "Germany application chain, step 11: Blocked account (Sperrkonto) or a Verpflichtungserklärung",
+    "Germany application chain, step 21: Convert to a residence permit (Aufenthaltserlaubnis, Section 16b)"
+   ],
+   "datapoints": "Visa and application route",
+   "quote": "For a stay for study purposes, a monthly amount of 992.00 euros must be available, i.e. 11,904.00 euros per year (current value for the year 2026).",
+   "checked": "14 September 2026",
+   "refs": [
+    "chain-11",
+    "chain-21"
+   ],
+   "records": 2,
+   "example_record": "chain-11",
+   "backs_example": "Germany application chain, step 11: Blocked account (Sperrkonto) or a Verpflichtungserklärung",
+   "http": "403",
+   "link_state": "blocked to robots"
+  },
+  {
+   "url": "https://www.daad.de/en/studying-in-germany/living-in-germany/registering/",
+   "page_type": "Visa or application step",
+   "backs": [
+    "Germany application chain, step 17: Find accommodation with a Wohnungsgeberbestätigung",
+    "Germany application chain, step 19: Register the address (Anmeldung)"
+   ],
+   "datapoints": "Visa and application route",
+   "quote": "Tenancy agreement or confirmation from your landlord that you have moved in",
+   "checked": "14 September 2026",
+   "refs": [
+    "chain-17",
+    "chain-19"
+   ],
+   "records": 2,
+   "example_record": "chain-17",
+   "backs_example": "Germany application chain, step 17: Find accommodation with a Wohnungsgeberbestätigung",
+   "http": "403",
+   "link_state": "blocked to robots"
+  },
+  {
+   "url": "https://www.ebs.edu/en/ebs-executive-education/open-programmes/general-management-program",
+   "page_type": "Programme page",
+   "backs": [
+    "EBS Universität, General Management (BSc) - English Track",
+    "EBS Universität, Management (BSc) - General Management English Track"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-017",
+    "DE-018"
+   ],
+   "records": 2,
+   "example_record": "DE-017",
+   "backs_example": "EBS Universität, General Management (BSc) - English Track",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.lancasterleipzig.de/study/undergraduate/entry-requirements/",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Lancaster University Leipzig, Computer Science (BSc Hons)",
+    "Lancaster University Leipzig, Software Engineering (BSc Hons)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-036",
+    "DE-037"
+   ],
+   "records": 2,
+   "example_record": "DE-036",
+   "backs_example": "Lancaster University Leipzig, Computer Science (BSc Hons)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.tum.de/en/studies/application/bachelors-degree-programs",
+   "page_type": "Programme page",
+   "backs": [
+    "Technical University of Munich (TUM), Informatics (BSc)",
+    "Technical University of Munich (TUM), Management and Technology (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "4 September 2026",
+   "refs": [
+    "DE-044",
+    "DE-045"
+   ],
+   "records": 2,
+   "example_record": "DE-044",
+   "backs_example": "Technical University of Munich (TUM), Informatics (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://aps-india.de/news/",
+   "page_type": "Visa or application step",
+   "backs": [
+    "Germany application chain, step 2: NEW 2026: the 70 percent Class XII floor and the one-academic-year bridge"
+   ],
+   "datapoints": "Visa and application route",
+   "quote": "From Winter Semester 2026/27 onwards, the updated criteria specify a minimum overall score of 70% of the maximum achievable marks in the Indian Class XII certificate.",
+   "checked": "14 September 2026",
+   "refs": [
+    "chain-2"
+   ],
+   "records": 1,
+   "example_record": "chain-2",
+   "backs_example": "Germany application chain, step 2: NEW 2026: the 70 percent Class XII floor and the one-academic-year bridge",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://aps-india.de/wp-content/uploads/2023/05/Leaflet_XII-Grade-1.pdf",
+   "page_type": "Visa or application step",
+   "backs": [
+    "Germany application chain, step 4: APS certificate"
+   ],
+   "datapoints": "Visa and application route",
+   "quote": "The verification fee amounts to 18,000/- INR.",
+   "checked": "14 September 2026",
+   "refs": [
+    "chain-4"
+   ],
+   "records": 1,
+   "example_record": "chain-4",
+   "backs_example": "Germany application chain, step 4: APS certificate",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://aps-india.de/wp-content/uploads/2026/06/Leaflet_BA_Graduates_English_dMAT_June2026.pdf",
+   "page_type": "Visa or application step",
+   "backs": [
+    "Germany application chain, step 5: NEW 2026: dMAT for Indian Master's applicants in the affected fields"
+   ],
+   "datapoints": "Visa and application route",
+   "quote": "The requirement applies only if the applicant's previous degree falls within one of the affected fields published by APS India and the application relates to the summer semester 2027 intake or a subsequent intake.",
+   "checked": "14 September 2026",
+   "refs": [
+    "chain-5"
+   ],
+   "records": 1,
+   "example_record": "chain-5",
+   "backs_example": "Germany application chain, step 5: NEW 2026: dMAT for Indian Master's applicants in the affected fields",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://code.berlin/en/study/bachelor/digital-design-innovation/",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "CODE University of Applied Sciences, Digital Design & Innovation (B. A.)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-008"
+   ],
+   "records": 1,
+   "example_record": "DE-008",
+   "backs_example": "CODE University of Applied Sciences, Digital Design & Innovation (B. A.)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://code.berlin/en/study/bachelor/software-engineering/",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "CODE University of Applied Sciences, Software Engineering (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-010"
+   ],
+   "records": 1,
+   "example_record": "DE-010",
+   "backs_example": "CODE University of Applied Sciences, Software Engineering (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://constructor.university/programs/undergraduate-education/biochemistry-cell-biology",
+   "page_type": "Programme page",
+   "backs": [
+    "Constructor University (formerly Jacobs Bremen), Biochemistry and Cell Biology (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-012"
+   ],
+   "records": 1,
+   "example_record": "DE-012",
+   "backs_example": "Constructor University (formerly Jacobs Bremen), Biochemistry and Cell Biology (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://constructor.university/programs/undergraduate-education/computer-science",
+   "page_type": "Programme page",
+   "backs": [
+    "Constructor University (formerly Jacobs Bremen), Computer Science (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-013"
+   ],
+   "records": 1,
+   "example_record": "DE-013",
+   "backs_example": "Constructor University (formerly Jacobs Bremen), Computer Science (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://constructor.university/programs/undergraduate-education/global-economics-management",
+   "page_type": "Programme page",
+   "backs": [
+    "Constructor University (formerly Jacobs Bremen), Global Economics and Management (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-011"
+   ],
+   "records": 1,
+   "example_record": "DE-011",
+   "backs_example": "Constructor University (formerly Jacobs Bremen), Global Economics and Management (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://constructor.university/programs/undergraduate-education/international-relations-politics-history",
+   "page_type": "Programme page",
+   "backs": [
+    "Constructor University (formerly Jacobs Bremen), International Relations: Politics and History"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-014"
+   ],
+   "records": 1,
+   "example_record": "DE-014",
+   "backs_example": "Constructor University (formerly Jacobs Bremen), International Relations: Politics and History",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://constructor.university/programs/undergraduate-education/robotics-intelligent-systems",
+   "page_type": "Programme page",
+   "backs": [
+    "Constructor University (formerly Jacobs Bremen), Robotics and Intelligent Systems (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-015"
+   ],
+   "records": 1,
+   "example_record": "DE-015",
+   "backs_example": "Constructor University (formerly Jacobs Bremen), Robotics and Intelligent Systems (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://constructor.university/programs/undergraduate-education/software-data-and-technology",
+   "page_type": "Programme page",
+   "backs": [
+    "Constructor University (formerly Jacobs Bremen), Software, Data and Technology (BSc) - NEW"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-016"
+   ],
+   "records": 1,
+   "example_record": "DE-016",
+   "backs_example": "Constructor University (formerly Jacobs Bremen), Software, Data and Technology (BSc) - NEW",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://daad.de/en/study-and-research-in-germany/first-steps-germany/enrolling",
+   "page_type": "Visa or application step",
+   "backs": [
+    "Germany application chain, step 20: Enrol at the university (Immatrikulation)"
+   ],
+   "datapoints": "Visa and application route",
+   "quote": "Only once you have enrolled can you attend courses at your higher education institution, take exams and gain an academic degree.",
+   "checked": "14 September 2026",
+   "refs": [
+    "chain-20"
+   ],
+   "records": 1,
+   "example_record": "chain-20",
+   "backs_example": "Germany application chain, step 20: Enrol at the university (Immatrikulation)",
+   "http": "403",
+   "link_state": "blocked to robots"
+  },
+  {
+   "url": "https://discover.berlinsbi.com/germany-berlin-hamburg-campus?utm_source=google&utm_medium=ppc&utm_campaign=b:bsbi-deu-p:brand-generic-o:cv-c:search-g:me-ae-l:en-ns&utm_campaignid=24083754860&utm_content=196567351817&utm_term=berlin%20school%20of%20business%20and%20innovation&utm_matchtype=e&utm_creative=818857081862&utm_network=g&utm_device=c&utm_placement=&gad_source=1&gad_campaignid=24083754860&gbraid=0AAAAADCV97vX14MTatasuDOsLSLDc_5vo&gclid=CjwKCAjwwfnUBhAtEiwAfQpAYqWclfTY6XQlM0pI_Qa8sMQ96OC_-Rl1R_NXdcRg10VYDxsgNteOpxoC9awQAvD_BwE",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Berlin School of Business and Innovation (BSBI), International Business (BA Hons)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-007"
+   ],
+   "records": 1,
+   "example_record": "DE-007",
+   "backs_example": "Berlin School of Business and Innovation (BSBI), International Business (BA Hons)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://en.ism.de/full-degree-students/bachelor-programs/bachelor-international-management/overview",
+   "page_type": "Programme page",
+   "backs": [
+    "International School of Management (ISM), B.Sc. International Management"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-031"
+   ],
+   "records": 1,
+   "example_record": "DE-031",
+   "backs_example": "International School of Management (ISM), B.Sc. International Management",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://giu-berlin.de/admission.aspx",
+   "page_type": "Admissions page",
+   "backs": [
+    "German International University, Bachelor of Arts in Design"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "4 September 2026",
+   "refs": [
+    "DE-096"
+   ],
+   "records": 1,
+   "example_record": "DE-096",
+   "backs_example": "German International University, Bachelor of Arts in Design",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://india.diplo.de/in-en/2735594-2735594",
+   "page_type": "Visa or application step",
+   "backs": [
+    "Germany application chain, step 18: 2026: the Entry/Exit System (EES) and the visa-free 90/180 clock"
+   ],
+   "datapoints": "Visa and application route",
+   "quote": "Exempt from this requirement are, among others, citizens of the EU , the EEA and Switzerland, in addition to holders of residence permits and visas for long-term stays.",
+   "checked": "14 September 2026",
+   "refs": [
+    "chain-18"
+   ],
+   "records": 1,
+   "example_record": "chain-18",
+   "backs_example": "Germany application chain, step 18: 2026: the Entry/Exit System (EES) and the visa-free 90/180 clock",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://india.diplo.de/in-en/service/2755482-2755482",
+   "page_type": "Visa or application step",
+   "backs": [
+    "Germany application chain, step 14: NEW 2026: complete the online application in the Consular Services Portal first"
+   ],
+   "datapoints": "Visa and application route",
+   "quote": "Only then will you receive a link to book an on-site-appointment at the end of the process.",
+   "checked": "14 September 2026",
+   "refs": [
+    "chain-14"
+   ],
+   "records": 1,
+   "example_record": "chain-14",
+   "backs_example": "Germany application chain, step 14: NEW 2026: complete the online application in the Consular Services Portal first",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://india.diplo.de/in-en/ueber-uns/mumbai/waiting-list-for-student-visa-2669124",
+   "page_type": "Visa or application step",
+   "backs": [
+    "Germany application chain, step 15: Book and attend the on-site appointment (VFS)"
+   ],
+   "datapoints": "Visa and application route",
+   "quote": "The upcoming winter semester is not a valid reason for granting a special appointment.",
+   "checked": "14 September 2026",
+   "refs": [
+    "chain-15"
+   ],
+   "records": 1,
+   "example_record": "chain-15",
+   "backs_example": "Germany application chain, step 15: Book and attend the on-site appointment (VFS)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://india.diplo.de/resource/blob/2667080/85ccf154e38cd7c5c36721503a49774c/infostudents-data.pdf",
+   "page_type": "Visa or application step",
+   "backs": [
+    "Germany application chain, step 16: Visa processing and the decision"
+   ],
+   "datapoints": "Visa and application route",
+   "quote": "As your application will be forwarded to the competent Aliens' Authorities in Germany, the processing of your application will take six to eight weeks.",
+   "checked": "14 September 2026",
+   "refs": [
+    "chain-16"
+   ],
+   "records": 1,
+   "example_record": "chain-16",
+   "backs_example": "Germany application chain, step 16: Visa processing and the decision",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://saarland-informatics-campus.de/en/computerscience-course/",
+   "page_type": "Programme page",
+   "backs": [
+    "Saarland University, Computer Science (English)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "All courses are taught in English",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-054"
+   ],
+   "records": 1,
+   "example_record": "DE-054",
+   "backs_example": "Saarland University, Computer Science (English)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://uni-freiburg.de/ucf/las/",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "University of Freiburg, Liberal Arts and Sciences (BSc - English)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-050"
+   ],
+   "records": 1,
+   "example_record": "DE-050",
+   "backs_example": "University of Freiburg, Liberal Arts and Sciences (BSc - English)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://whitecliffe.de/en/programs/ba-architecture/",
+   "page_type": "Programme page",
+   "backs": [
+    "Berlin International University of Applied Sciences (BI), Architecture (BA)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-003"
+   ],
+   "records": 1,
+   "example_record": "DE-003",
+   "backs_example": "Berlin International University of Applied Sciences (BI), Architecture (BA)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://whitecliffe.de/en/programs/ba-business-administration-international-management-marketing/?utm_source=google.com&utm_medium=referral&utm_campaign=fallback_referral",
+   "page_type": "Programme page",
+   "backs": [
+    "Berlin International University of Applied Sciences (BI), BA Business Administration | International Management & Marketing"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-004"
+   ],
+   "records": 1,
+   "example_record": "DE-004",
+   "backs_example": "Berlin International University of Applied Sciences (BI), BA Business Administration | International Management & Marketing",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://whitecliffe.de/en/programs/ba-graphic-design-visual-communication/?utm_source=google.com&utm_medium=referral&utm_campaign=fallback_referral",
+   "page_type": "Programme page",
+   "backs": [
+    "Berlin International University of Applied Sciences (BI), BA Graphic Design & Visual Communication"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-005"
+   ],
+   "records": 1,
+   "example_record": "DE-005",
+   "backs_example": "Berlin International University of Applied Sciences (BI), BA Graphic Design & Visual Communication",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://whitecliffe.de/en/programs/ba-interior-architecture-interior-design/?utm_source=google.com&utm_medium=referral&utm_campaign=fallback_referral",
+   "page_type": "Programme page",
+   "backs": [
+    "Berlin International University of Applied Sciences (BI), BA Interior Architecture/Interior Design"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-006"
+   ],
+   "records": 1,
+   "example_record": "DE-006",
+   "backs_example": "Berlin International University of Applied Sciences (BI), BA Interior Architecture/Interior Design",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.b-tu.de/en/life-science-international-health-bs",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Brandenburg University of Technology Cottbus-Senftenberg, Life Science and International Health"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-084"
+   ],
+   "records": 1,
+   "example_record": "DE-084",
+   "backs_example": "Brandenburg University of Technology Cottbus-Senftenberg, Life Science and International Health",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.carlbenzschool.kit.edu/costs-fees.php",
+   "page_type": "Fees page",
+   "backs": [
+    "Karlsruhe Institute of Technology (KIT) - Carl Benz School, Mechanical Engineering International (BSc) - English"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-034"
+   ],
+   "records": 1,
+   "example_record": "DE-034",
+   "backs_example": "Karlsruhe Institute of Technology (KIT) - Carl Benz School, Mechanical Engineering International (BSc) - English",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.daad.de/en/studying-in-germany/living-in-germany/finances/",
+   "page_type": "Visa or application step",
+   "backs": [
+    "Germany application chain, step 13: Budget the semester contribution and any state tuition"
+   ],
+   "datapoints": "Visa and application route",
+   "quote": "The semester contribution varies between higher education institutions and comes to between 70 and 430 EUR.",
+   "checked": "14 September 2026",
+   "refs": [
+    "chain-13"
+   ],
+   "records": 1,
+   "example_record": "chain-13",
+   "backs_example": "Germany application chain, step 13: Budget the semester contribution and any state tuition",
+   "http": "403",
+   "link_state": "blocked to robots"
+  },
+  {
+   "url": "https://www.fau.eu/degree-program/artificial-intelligence-b-sc/",
+   "page_type": "Programme page",
+   "backs": [
+    "FAU Erlangen-Nürnberg, Artificial Intelligence BSc"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "12 September 2026",
+   "refs": [
+    "DE-081"
+   ],
+   "records": 1,
+   "example_record": "DE-081",
+   "backs_example": "FAU Erlangen-Nürnberg, Artificial Intelligence BSc",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-science/bachelor-computational-business-analytics",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Frankfurt School of Finance & Management, Computational Business Analytics (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-021"
+   ],
+   "records": 1,
+   "example_record": "DE-021",
+   "backs_example": "Frankfurt School of Finance & Management, Computational Business Analytics (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-science/bachelor-in-business-administration",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Frankfurt School of Finance & Management, Business Administration (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-020"
+   ],
+   "records": 1,
+   "example_record": "DE-020",
+   "backs_example": "Frankfurt School of Finance & Management, Business Administration (BSc)",
+   "http": "404",
+   "link_state": "DEAD"
+  },
+  {
+   "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-science/bachelor-in-management-philosophy-economics",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Frankfurt School of Finance & Management, Management, Philosophy & Economics (BA)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-022"
+   ],
+   "records": 1,
+   "example_record": "DE-022",
+   "backs_example": "Frankfurt School of Finance & Management, Management, Philosophy & Economics (BA)",
+   "http": "404",
+   "link_state": "DEAD"
+  },
+  {
+   "url": "https://www.fu-berlin.de/en/studium/studienangebot/grundstaendige/nordamerikastudien_mono/index.html",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Free University of Berlin (FU Berlin), North American Studies (BA)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "For this study program, the language level C1 CEFR in English is required.",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-023"
+   ],
+   "records": 1,
+   "example_record": "DE-023",
+   "backs_example": "Free University of Berlin (FU Berlin), North American Studies (BA)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.gisma.com/programmes/undergraduate/bsc-international-business-management",
+   "page_type": "Programme page",
+   "backs": [
+    "GISMA Business School (now University of Applied Sciences), International Business Management (BA)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-024"
+   ],
+   "records": 1,
+   "example_record": "DE-024",
+   "backs_example": "GISMA Business School (now University of Applied Sciences), International Business Management (BA)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.h-brs.de/en/anna/study/bachelor/applied-biology",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Hochschule Bonn-Rhein-Sieg, Applied Biology (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-077"
+   ],
+   "records": 1,
+   "example_record": "DE-077",
+   "backs_example": "Hochschule Bonn-Rhein-Sieg, Applied Biology (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschule-rhein-waal.de/en/agribusiness-ba",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Rhine-Waal University of Applied Sciences, Agribusiness"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-070"
+   ],
+   "records": 1,
+   "example_record": "DE-070",
+   "backs_example": "Rhine-Waal University of Applied Sciences, Agribusiness",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschule-rhein-waal.de/en/bioengineering-bsc.html",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Rhine-Waal University of Applied Sciences, Bioengineering"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "Study entirely in English. All courses and exams are offered in the language of instruction. Your entire degree programme is taught in English.",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-058"
+   ],
+   "records": 1,
+   "example_record": "DE-058",
+   "backs_example": "Rhine-Waal University of Applied Sciences, Bioengineering",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschule-rhein-waal.de/en/engineering-bsc",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Rhine-Waal University of Applied Sciences, Engineering"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-074"
+   ],
+   "records": 1,
+   "example_record": "DE-074",
+   "backs_example": "Rhine-Waal University of Applied Sciences, Engineering",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschule-rhein-waal.de/en/engineering-for-sustainability-bsc",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Rhine-Waal University of Applied Sciences, Engineering for Sustainability"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-061"
+   ],
+   "records": 1,
+   "example_record": "DE-061",
+   "backs_example": "Rhine-Waal University of Applied Sciences, Engineering for Sustainability",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschule-rhein-waal.de/en/environment-and-energy-bsc",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Rhine-Waal University of Applied Sciences, Environment and Energy"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-063"
+   ],
+   "records": 1,
+   "example_record": "DE-063",
+   "backs_example": "Rhine-Waal University of Applied Sciences, Environment and Energy",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschule-rhein-waal.de/en/information-and-communication-design-ba",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Rhine-Waal University of Applied Sciences, Information and Communication Design"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-072"
+   ],
+   "records": 1,
+   "example_record": "DE-072",
+   "backs_example": "Rhine-Waal University of Applied Sciences, Information and Communication Design",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschule-rhein-waal.de/en/infotronic-systems-engineering-bsc",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Rhine-Waal University of Applied Sciences, Infotronic Systems Engineering"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-060"
+   ],
+   "records": 1,
+   "example_record": "DE-060",
+   "backs_example": "Rhine-Waal University of Applied Sciences, Infotronic Systems Engineering",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschule-rhein-waal.de/en/international-business-administration-ba",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Rhine-Waal University of Applied Sciences, International Business Administration"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-067"
+   ],
+   "records": 1,
+   "example_record": "DE-067",
+   "backs_example": "Rhine-Waal University of Applied Sciences, International Business Administration",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschule-rhein-waal.de/en/international-business-and-management-ba",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Rhine-Waal University of Applied Sciences, International Business and Management"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-066"
+   ],
+   "records": 1,
+   "example_record": "DE-066",
+   "backs_example": "Rhine-Waal University of Applied Sciences, International Business and Management",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschule-rhein-waal.de/en/international-relations-ba",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Rhine-Waal University of Applied Sciences, International Relations"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-068"
+   ],
+   "records": 1,
+   "example_record": "DE-068",
+   "backs_example": "Rhine-Waal University of Applied Sciences, International Relations",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschule-rhein-waal.de/en/international-taxation-and-law-ba",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Rhine-Waal University of Applied Sciences, International Taxation and Law"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-069"
+   ],
+   "records": 1,
+   "example_record": "DE-069",
+   "backs_example": "Rhine-Waal University of Applied Sciences, International Taxation and Law",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschule-rhein-waal.de/en/mobility-and-logistics-bsc",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Rhine-Waal University of Applied Sciences, Mobility and Logistics"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-064"
+   ],
+   "records": 1,
+   "example_record": "DE-064",
+   "backs_example": "Rhine-Waal University of Applied Sciences, Mobility and Logistics",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschule-rhein-waal.de/en/nature-inspired-materials-bsc",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Rhine-Waal University of Applied Sciences, Nature-Inspired Materials"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-065"
+   ],
+   "records": 1,
+   "example_record": "DE-065",
+   "backs_example": "Rhine-Waal University of Applied Sciences, Nature-Inspired Materials",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschule-rhein-waal.de/en/sustainable-agriculture-bsc",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Rhine-Waal University of Applied Sciences, Sustainable Agriculture"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-071"
+   ],
+   "records": 1,
+   "example_record": "DE-071",
+   "backs_example": "Rhine-Waal University of Applied Sciences, Sustainable Agriculture",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschule-rhein-waal.de/en/sustainable-tourism-ba",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Rhine-Waal University of Applied Sciences, Sustainable Tourism"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-073"
+   ],
+   "records": 1,
+   "example_record": "DE-073",
+   "backs_example": "Rhine-Waal University of Applied Sciences, Sustainable Tourism",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschulstart.de/informieren-planen/internationale-bewerbende",
+   "page_type": "Visa or application step",
+   "backs": [
+    "Germany application chain, step 8: Apply through the right portal"
+   ],
+   "datapoints": "Visa and application route",
+   "quote": "Die Hochschulen können aber für ausländische Studienbewerberinnen und Studienbewerber - abweichend von der Regelung für Deutsche - die Vergabe der Studienplätze im Jahresrhythmus sowie als einzigen Bewerbungstermin den 15. Januar vorsehen.",
+   "checked": "14 September 2026",
+   "refs": [
+    "chain-8"
+   ],
+   "records": 1,
+   "example_record": "chain-8",
+   "backs_example": "Germany application chain, step 8: Apply through the right portal",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hochschulstart.de/informieren-planen/verfahrensdetails",
+   "page_type": "Visa or application step",
+   "backs": [
+    "Germany application chain, step 9: Selection stage, where one exists"
+   ],
+   "datapoints": "Visa and application route",
+   "quote": "Innerhalb der Koordinierungsphase wird durch die Hochschulen ermittelt, ob Sie Zulassungsangebote für Ihre Bewerbungen erhalten können.",
+   "checked": "14 September 2026",
+   "refs": [
+    "chain-9"
+   ],
+   "records": 1,
+   "example_record": "chain-9",
+   "backs_example": "Germany application chain, step 9: Selection stage, where one exists",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hs-fresenius.com/study-programs/international-business-management-bachelor/",
+   "page_type": "Programme page",
+   "backs": [
+    "Hochschule Fresenius, International Business Management"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-026"
+   ],
+   "records": 1,
+   "example_record": "DE-026",
+   "backs_example": "Hochschule Fresenius, International Business Management",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hs-mittweida.de/en/studying/course-offerings/applied-mathematics-bachelors/",
+   "page_type": "Programme page",
+   "backs": [
+    "Mittweida University of Applied Sciences, Applied Mathematics"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "12 September 2026",
+   "refs": [
+    "DE-079"
+   ],
+   "records": 1,
+   "example_record": "DE-079",
+   "backs_example": "Mittweida University of Applied Sciences, Applied Mathematics",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hs-worms.de/fachbereiche/touristikverkehrswesen/studiengaenge/bachelor/aviation-management/studienprofil",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Worms University of Applied Sciences, Aviation Management"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "12 September 2026",
+   "refs": [
+    "DE-083"
+   ],
+   "records": 1,
+   "example_record": "DE-083",
+   "backs_example": "Worms University of Applied Sciences, Aviation Management",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.hswt.de/en/study/study-offer/bachelor/applied-informatics",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Weihenstephan-Triesdorf University of Applied Sciences, Applied Informatics"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-078"
+   ],
+   "records": 1,
+   "example_record": "DE-078",
+   "backs_example": "Weihenstephan-Triesdorf University of Applied Sciences, Applied Informatics",
+   "http": "401",
+   "link_state": "blocked to robots"
+  },
+  {
+   "url": "https://www.iu.org/bachelors/business-administration-on-campus/international-management-specialisation/",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "IU International University of Applied Sciences, Business Administration with International Management (BA)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-030"
+   ],
+   "records": 1,
+   "example_record": "DE-030",
+   "backs_example": "IU International University of Applied Sciences, Business Administration with International Management (BA)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.iu.org/bachelors/computer-science-on-campus/",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "IU International University of Applied Sciences, Computer Science (BSc) - English"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-028"
+   ],
+   "records": 1,
+   "example_record": "DE-028",
+   "backs_example": "IU International University of Applied Sciences, Computer Science (BSc) - English",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.iu.org/bachelors/computer-science-on-campus/data-science-specialisation/",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "IU International University of Applied Sciences, Computer Science with Data Science (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-029"
+   ],
+   "records": 1,
+   "example_record": "DE-029",
+   "backs_example": "IU International University of Applied Sciences, Computer Science with Data Science (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.lancasterleipzig.de/study/undergraduate/courses/business-management/",
+   "page_type": "Programme page",
+   "backs": [
+    "Lancaster University Leipzig, Business Management (BSc Hons)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-035"
+   ],
+   "records": 1,
+   "example_record": "DE-035",
+   "backs_example": "Lancaster University Leipzig, Business Management (BSc Hons)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.leuphana.de/en/college/bachelor/ba-studium-individuale.html",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Leuphana University Lüneburg, Studium Individuale (BA - English option)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "4 September 2026",
+   "refs": [
+    "DE-038"
+   ],
+   "records": 1,
+   "example_record": "DE-038",
+   "backs_example": "Leuphana University Lüneburg, Studium Individuale (BA - English option)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.munich-business-school.de/en/bachelor/bachelor-international-business",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Munich Business School (MBS), International Business (BBA)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-039"
+   ],
+   "records": 1,
+   "example_record": "DE-039",
+   "backs_example": "Munich Business School (MBS), International Business (BBA)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.mygermanuniversity.com/bachelor/digital-product-management/2393",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "University of europe for applied design, Digital Product Management"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "4 September 2026",
+   "refs": [
+    "DE-095"
+   ],
+   "records": 1,
+   "example_record": "DE-095",
+   "backs_example": "University of europe for applied design, Digital Product Management",
+   "http": "403",
+   "link_state": "blocked to robots"
+  },
+  {
+   "url": "https://www.phil.uni-mannheim.de/en/academics/bachelors-programs/ba-current-english-linguistics-and-literary-studies/#c104409",
+   "page_type": "Programme page",
+   "backs": [
+    "University of Mannheim, Current English Linguistics and Literary Studies (CELLS, BA)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "4 September 2026",
+   "refs": [
+    "DE-051"
+   ],
+   "records": 1,
+   "example_record": "DE-051",
+   "backs_example": "University of Mannheim, Current English Linguistics and Literary Studies (CELLS, BA)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/internationale-studieninteressierte/organisation-des-studienaufenthaltes/internationale-studierende/~bqmo/kosten/?lidx=1",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "RWTH Aachen University, Computer Science (BSc) - English track available"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "4 September 2026",
+   "refs": [
+    "DE-040"
+   ],
+   "records": 1,
+   "example_record": "DE-040",
+   "backs_example": "RWTH Aachen University, Computer Science (BSc) - English track available",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.srh-university.de/en/bachelor/advertising-brand-design/c/",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "SRH University, Advertising & Brand Design (BA)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-075"
+   ],
+   "records": 1,
+   "example_record": "DE-075",
+   "backs_example": "SRH University, Advertising & Brand Design (BA)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.srh-university.de/en/bachelor/applied-mechatronic-systems/e/",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "SRH University, Applied Mechatronic Systems"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "12 September 2026",
+   "refs": [
+    "DE-080"
+   ],
+   "records": 1,
+   "example_record": "DE-080",
+   "backs_example": "SRH University, Applied Mechatronic Systems",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.srh-university.de/en/bachelor/audio-design/m/",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "SRH University, Audio Design (BA)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "12 September 2026",
+   "refs": [
+    "DE-082"
+   ],
+   "records": 1,
+   "example_record": "DE-082",
+   "backs_example": "SRH University, Audio Design (BA)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.srh-university.de/en/bachelor/computer-science/i/",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "SRH Berlin University of Applied Sciences, Computer Science - International (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-041"
+   ],
+   "records": 1,
+   "example_record": "DE-041",
+   "backs_example": "SRH Berlin University of Applied Sciences, Computer Science - International (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.srh-university.de/en/bachelor/international-business-administration-business-psychology/b/",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "SRH Berlin University of Applied Sciences, BA Business Psychology English"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-043"
+   ],
+   "records": 1,
+   "example_record": "DE-043",
+   "backs_example": "SRH Berlin University of Applied Sciences, BA Business Psychology English",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.srh-university.de/en/bachelor/international-business-administration/b/",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "SRH Berlin University of Applied Sciences, International Business Administration (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-042"
+   ],
+   "records": 1,
+   "example_record": "DE-042",
+   "backs_example": "SRH Berlin University of Applied Sciences, International Business Administration (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.srh-university.de/en/bachelor/product-design/d/",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "SRH University, Product Design Bachelor of Arts"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "4 September 2026",
+   "refs": [
+    "DE-094"
+   ],
+   "records": 1,
+   "example_record": "DE-094",
+   "backs_example": "SRH University, Product Design Bachelor of Arts",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.th-rosenheim.de/en/studies-and-further-education/courses-of-study/bachelors-degree-programmes/applied-artificial-intelligence",
+   "page_type": "Programme page",
+   "backs": [
+    "Rosenheim Technical University of Applied Science, Applied Artificial Intelligence (AAI)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "10 September 2026",
+   "refs": [
+    "DE-076"
+   ],
+   "records": 1,
+   "example_record": "DE-076",
+   "backs_example": "Rosenheim Technical University of Applied Science, Applied Artificial Intelligence (AAI)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.tum.de/en/studies/degree-programs/detail/aerospace-bachelor-of-science-bsc",
+   "page_type": "Programme page",
+   "backs": [
+    "Technical University of Munich (TUM), Aerospace (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "The language of instruction for this program is English.",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-059"
+   ],
+   "records": 1,
+   "example_record": "DE-059",
+   "backs_example": "Technical University of Munich (TUM), Aerospace (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.tum.de/en/studies/degree-programs/detail/sustainable-management-and-technology-bachelor-of-science-bsc?tx_solr%5Bpage%5D=2&tx_solr%5Bq%5D=sustainable+resource+management&graduation=Bachelor#course-507",
+   "page_type": "Programme page",
+   "backs": [
+    "Technical University of Munich (TUM), Sustainable Management and Technology (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-046"
+   ],
+   "records": 1,
+   "example_record": "DE-046",
+   "backs_example": "Technical University of Munich (TUM), Sustainable Management and Technology (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.uni-assist.de/en/how-to-apply/plan-your-application/deadlines-processing-time/",
+   "page_type": "Visa or application step",
+   "backs": [
+    "Germany application chain, step 7: uni-assist preliminary review (VPD) or full application"
+   ],
+   "datapoints": "Visa and application route",
+   "quote": "You will usually receive your evaluation result in 4 to 6 weeks – counting from the day on which we received your online application form.",
+   "checked": "14 September 2026",
+   "refs": [
+    "chain-7"
+   ],
+   "records": 1,
+   "example_record": "chain-7",
+   "backs_example": "Germany application chain, step 7: uni-assist preliminary review (VPD) or full application",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.uni-bonn.de/en/studying/degree-programs/degree-programs-a-z/economics-bsc",
+   "page_type": "Programme page",
+   "backs": [
+    "University of Bonn, Economics (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "4 September 2026",
+   "refs": [
+    "DE-047"
+   ],
+   "records": 1,
+   "example_record": "DE-047",
+   "backs_example": "University of Bonn, Economics (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/dbs/study/english-speaking-cultures-englisch-bachelor",
+   "page_type": "Programme page",
+   "backs": [
+    "University of Bremen, English Speaking Cultures / English (BA)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "Language of delivery: English",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-049"
+   ],
+   "records": 1,
+   "example_record": "DE-049",
+   "backs_example": "University of Bremen, English Speaking Cultures / English (BA)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.uni-heidelberg.de/en/study/all-subjects/molecular-biotechnology/molecular-biotechnology-bachelor-100",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "Heidelberg University, Molecular Biotechnology (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "DEAD 404 - fix the URL first",
+   "refs": [
+    "DE-025"
+   ],
+   "records": 1,
+   "example_record": "DE-025",
+   "backs_example": "Heidelberg University, Molecular Biotechnology (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.uni-leipzig.de/en/studying/prospective-students/courses-of-study/degree-programme/course/show/international-physics-studies-programme-bsc",
+   "page_type": "Programme page",
+   "backs": [
+    "Leipzig University, International Physics Studies Program (Honours)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "Compulsory curriculum in English",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-057"
+   ],
+   "records": 1,
+   "example_record": "DE-057",
+   "backs_example": "Leipzig University, International Physics Studies Program (Honours)",
+   "http": "404",
+   "link_state": "DEAD"
+  },
+  {
+   "url": "https://www.uni-passau.de/en/bsc-artificial-intelligence",
+   "page_type": "Institution or programme page",
+   "backs": [
+    "University of Passau, Artificial Intelligence"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "You can complete the entire programme in English. For the first semesters, you can also attend lectures in German if you wish.",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-055"
+   ],
+   "records": 1,
+   "example_record": "DE-055",
+   "backs_example": "University of Passau, Artificial Intelligence",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.whu.edu/en/programs/bachelor-program/bachelor-in-business-psychology/",
+   "page_type": "Programme page",
+   "backs": [
+    "WHU Otto Beisheim School of Management, Business Psychology (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "Language: English",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-052"
+   ],
+   "records": 1,
+   "example_record": "DE-052",
+   "backs_example": "WHU Otto Beisheim School of Management, Business Psychology (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.whu.edu/en/programs/bachelor-program/bachelor-in-international-business-administration/",
+   "page_type": "Programme page",
+   "backs": [
+    "WHU Otto Beisheim School of Management, International Business Administration (BSc)"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-053"
+   ],
+   "records": 1,
+   "example_record": "DE-053",
+   "backs_example": "WHU Otto Beisheim School of Management, International Business Administration (BSc)",
+   "http": "200",
+   "link_state": "live"
+  },
+  {
+   "url": "https://www.wiso.rw.fau.eu/degree-program/international-economic-studies-ies-b-sc/",
+   "page_type": "Programme page",
+   "backs": [
+    "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), International Economic Studies"
+   ],
+   "datapoints": "Accreditation, Deadline, English requirement, Entry requirements, Fees, Living costs, Programme facts, Scholarships, Visa and application route",
+   "quote": "Teaching language completely in English.",
+   "checked": "8 September 2026",
+   "refs": [
+    "DE-056"
+   ],
+   "records": 1,
+   "example_record": "DE-056",
+   "backs_example": "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), International Economic Studies",
+   "http": "200",
+   "link_state": "live"
+  }
+ ]
+}
