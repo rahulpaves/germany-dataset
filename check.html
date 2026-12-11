@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Data checks | Pave</title>
+<style>
+  :root{--ink:#0d1b2a;--body:#33415c;--soft:#5a6b85;--line:#dfe6ef;--primary:#2b4fe3;--bg:#f4f6fa;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--bg);color:var(--body);
+       font:15px/1.55 Inter,ui-sans-serif,-apple-system,"Segoe UI",Roboto,sans-serif;}
+  .wrap{max-width:1180px;margin:0 auto;padding:38px 22px 80px;}
+  h1{font-size:27px;letter-spacing:-.02em;color:var(--ink);margin:0 0 6px;}
+  .lede{color:var(--soft);font-size:14.5px;max-width:74ch;margin-bottom:6px;}
+  .stamp{color:var(--soft);font-size:13px;margin-bottom:22px;}
+  .tiles{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:26px;}
+  .tile{border:1px solid var(--line);background:#fff;border-radius:11px;padding:11px 15px;
+        cursor:pointer;min-width:112px;}
+  .tile:hover{border-color:#b9c8e8;}
+  .tile[aria-current="true"]{background:#0d1b2a;border-color:#0d1b2a;}
+  .tile[aria-current="true"] b,.tile[aria-current="true"] span{color:#fff;}
+  .tile b{display:block;font-size:21px;color:var(--ink);font-variant-numeric:tabular-nums;}
+  .tile span{font-size:12px;color:var(--soft);}
+  table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);
+        border-radius:12px;overflow:hidden;}
+  th{text-align:left;font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;
+     color:#fff;background:#1f2937;padding:11px 12px;font-weight:700;}
+  td{padding:11px 12px;border-top:1px solid var(--line);font-size:13.5px;vertical-align:top;}
+  tr:target td{background:#fff7e6;}
+  .pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11.5px;
+        font-weight:700;white-space:nowrap;}
+  .s-deadline-past{background:#f8dee3;color:#8d243a;}
+  .s-quote-gone{background:#f8dee3;color:#8d243a;}
+  .s-link-dead{background:#f8dee3;color:#8d243a;}
+  .s-deadline-rolled{background:#fdf0dc;color:#7a4a10;}
+  .s-quote-partial{background:#fdf0dc;color:#7a4a10;}
+  .s-deadline-near{background:#fdf0dc;color:#7a4a10;}
+  .s-blocked{background:#eef1f7;color:#33415c;}
+  .s-unreachable{background:#eef1f7;color:#33415c;}
+  .s-no-source{background:#eef1f7;color:#33415c;}
+  .s-live-no-quote{background:#eef1f7;color:#33415c;}
+  .s-ok{background:#e4f1ec;color:#12563b;}
+  .s-deadline-unparseable{background:#fdf0dc;color:#7a4a10;}
+  a{color:var(--primary);}
+  .rid{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;white-space:nowrap;}
+  .muted{color:var(--soft);font-size:12.5px;}
+  .acts a{margin-right:10px;white-space:nowrap;font-size:12.5px;}
+  .empty{padding:30px;text-align:center;color:var(--soft);}
+  .note{background:#fff;border:1px solid var(--line);border-left:3px solid var(--primary);
+        border-radius:0 10px 10px 0;padding:13px 16px;margin:0 0 24px;font-size:13.5px;max-width:86ch;}
+  .note b{color:var(--ink);}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Data checks</h1>
+  <p class="lede">Every record is re-checked against the page it came from. This page shows what
+     moved. Nothing here has been changed in the data: the check reports, a person decides.</p>
+  <p class="stamp" id="stamp">Loading&hellip;</p>
+
+  <div class="note">
+    <b>How to read it.</b> A past deadline needs no page visit, it is arithmetic, and it means a
+    record is telling a counsellor that a closed date is the next one. A gone quote means the
+    sentence we verified is no longer on the page, so the fact behind it may have moved. Blocked
+    means the university refused an automated request, which is its bot filter rather than a dead
+    page, so only a person can settle it.
+  </div>
+
+  <div class="tiles" id="tiles"></div>
+  <div id="out"></div>
+</div>
+
+<script>
+(function(){
+  var ORDER = ["deadline-past","quote-gone","link-dead","deadline-rolled","quote-partial",
+               "deadline-near","deadline-unparseable","blocked","unreachable","no-source",
+               "live-no-quote","ok"];
+  var LABEL = {
+    "deadline-past":"Deadline passed","quote-gone":"Quote gone","link-dead":"Source dead",
+    "deadline-rolled":"Year rolled","quote-partial":"Quote partial","deadline-near":"Closing soon",
+    "deadline-unparseable":"Bad date","blocked":"Blocked by site","unreachable":"Unreachable",
+    "no-source":"No source","live-no-quote":"Live, unquoted","ok":"OK"};
+  function esc(s){var d=document.createElement("i");d.textContent=s==null?"":String(s);return d.innerHTML;}
+
+  var qs = new URLSearchParams(location.search);
+  var only = (qs.get("id")||"").toUpperCase();
+  var filter = qs.get("state") || "";
+
+  fetch("data/checks.json?v=" + Date.now()).then(function(r){return r.json();}).then(function(d){
+    var checks = d.checks || [];
+    document.getElementById("stamp").innerHTML =
+      "Last run " + esc((d.generated||"").replace("T"," ").replace("+00:00"," UTC")) +
+      " &middot; " + esc(d.total_records) + " records considered &middot; " +
+      esc(checks.length) + " findings" +
+      ((d.changed_since_last_run||[]).length
+        ? " &middot; <b>" + d.changed_since_last_run.length + " changed since the run before</b>" : "");
+
+    var counts = {};
+    checks.forEach(function(c){ counts[c.state] = (counts[c.state]||0)+1; });
+    var tiles = document.getElementById("tiles");
+    tiles.innerHTML =
+      '<div class="tile" data-state="" ' + (filter?"":'aria-current="true"') + '><b>' +
+      checks.length + '</b><span>everything</span></div>' +
+      ORDER.filter(function(s){return counts[s];}).map(function(s){
+        return '<div class="tile" data-state="'+s+'"'+(filter===s?' aria-current="true"':'')+
+               '><b>'+counts[s]+'</b><span>'+LABEL[s]+'</span></div>';
+      }).join("");
+    tiles.addEventListener("click", function(e){
+      var t = e.target.closest(".tile"); if(!t) return;
+      var s = t.getAttribute("data-state");
+      var u = new URL(location.href);
+      if (s) u.searchParams.set("state", s); else u.searchParams.delete("state");
+      u.searchParams.delete("id");
+      location.href = u.toString();
+    });
+
+    var rows = checks.filter(function(c){
+      if (only) return c.record_id.toUpperCase() === only;
+      if (filter) return c.state === filter;
+      return true;
+    });
+    rows.sort(function(a,b){
+      var d = ORDER.indexOf(a.state) - ORDER.indexOf(b.state);
+      return d || (a.record_id < b.record_id ? -1 : 1);
+    });
+
+    if (!rows.length){
+      document.getElementById("out").innerHTML =
+        '<div class="empty">Nothing matching. ' +
+        (only ? 'Record <b>'+esc(only)+'</b> has no open finding, which means it passed its last check.'
+              : '') + '</div>';
+      return;
+    }
+
+    document.getElementById("out").innerHTML =
+      '<table><thead><tr><th>State</th><th>Record</th><th>Institution</th>' +
+      '<th>What the check found</th><th>Open</th></tr></thead><tbody>' +
+      rows.map(function(c){
+        return '<tr id="'+esc(c.record_id)+'">' +
+          '<td><span class="pill s-'+esc(c.state)+'">'+esc(LABEL[c.state]||c.state)+'</span></td>' +
+          '<td class="rid">'+esc(c.record_id)+'<div class="muted">'+esc(c.country)+'</div></td>' +
+          '<td>'+esc(c.institution)+'<div class="muted">'+esc((c.programme||"").slice(0,62))+'</div></td>' +
+          '<td>'+esc(c.detail||"") +
+            (c.suggest ? '<div class="muted">suggested: <b>'+esc(c.suggest)+'</b></div>' : '') +
+          '</td>' +
+          '<td class="acts">' +
+            (c.url ? '<a href="'+esc(c.url)+'" target="_blank" rel="noopener">source</a>' : '') +
+            '<a href="file.html?country='+esc(c.country)+'#'+esc(c.record_id)+'" target="_blank">record</a>' +
+            '<a href="?id='+esc(c.record_id)+'">link</a>' +
+          '</td></tr>';
+      }).join("") + '</tbody></table>';
+
+    if (only && rows.length) location.hash = rows[0].record_id;
+  }).catch(function(){
+    document.getElementById("stamp").textContent = "Could not load data/checks.json.";
+  });
+})();
+</script>
+</body>
+</html>

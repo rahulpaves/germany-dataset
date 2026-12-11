@@ -1,5 +1,10 @@
 [
  {
+  "date": "2026-12-11",
+  "title": "Every record now re-checks itself against the page it came from",
+  "body": "A nightly job re-reads each record against its own source. It does three things: arithmetic on the deadline, which needs no page visit; a check that the source URL still resolves; and a check that the exact sentence we quoted is still on the page. The first run found 289 records showing a closed date as the next one. 174 of those were annual deadlines that simply needed their year rolled, which is arithmetic on what the record already says, so those were corrected automatically and each carries a note saying so. The remaining 115 need a person to read the new cycle's page, and they are listed on the checks dashboard. Nothing else is ever changed automatically: a quote that has moved or a deadline that has genuinely lapsed needs judgement, and a script that guesses at those would quietly break the one thing this file is sold on."
+ },
+ {
   "date": "2026-09-22",
   "title": "United Kingdom added: 1,287 courses and a 22 step visa chain",
   "body": "150 universities with the UCAS code, the IB, A Level and US requirements, the deadline and the international fee on each. This file is compiled from course listings rather than read page by page, so it carries no quote and every record says so and links to the course page. Four defects in the source were fixed rather than shipped: 560 duplicate rows merged, 301 courses where the source gave two different IB requirements now say so, 25 medicine rows that put a whole course total in a per year column are corrected, and 27 non-medical courses that wrongly cited the UCAT medicine test have it removed. The 22 step chain is held to the verified standard: every step sourced to gov.uk or UCAS and quoted. It covers the 15 October Oxbridge and medicine deadline, admissions test registration closing before UCAS, the 28 day maintenance funds rule, the 776 pounds a year health surcharge, ATAS for integrated masters courses, and the TB test rule that follows where a student has lived rather than which passport they hold."

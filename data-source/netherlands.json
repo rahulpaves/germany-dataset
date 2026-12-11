@@ -1086,7 +1086,7 @@
     "apply": "Studielink (opens 1 October) + UM MyApplication portal",
     "notes": "Selection is essay+CV+grades — not a 'motivation letter' as such. Outcome/ranking 15 April; acceptance via Studielink within 2 weeks of placement offer.",
     "verified_status": "Confirmed",
-    "corrected_value_if_any": "Sheet '1 April (selective)' is wrong — IB is numerus fixus with a 15 January deadline for everyone. Sheet IELTS 6.5 is wrong — UM requires 6.0/TOEFL 80. Sheet CBSE 'Min 80% recommended' replaced by UM's actual rule (A1-B1 in 5 academic subjects; state boards not accepted). Fee estimate 14,500-16,000 replaced by actual EUR 13,200.",
+    "corrected_value_if_any": "Sheet '1 April (selective)' is wrong — IB is numerus fixus with a 15 January deadline for everyone. Sheet IELTS 6.5 is wrong — UM requires 6.0/TOEFL 80. Sheet CBSE 'Min 80% recommended' replaced by UM's actual rule (A1-B1 in 5 academic subjects; state boards not accepted). Fee estimate 14,500-16,000 replaced by actual EUR 13,200. Sortable deadline rolled 2026-01-15 to 2027-01-15 by the automated check on 2026-12-11; the record states this deadline without a year, so it recurs. The day and month are unchanged.",
     "source_url_you_used": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/international-business/admission-requirements ; https://www.maastrichtuniversity.nl/file/overzicht-instellingstarieven-bachelors-en-masters-2026-270pdf ; https://maastrichtuniversity.nl/node/61518",
     "exact_quote": "'International Business is a numerus fixus programme with selection by the educational institution.' '15 January 2026, 23:59 CET — Deadline for completing the entire application process if you have an EU/EEA or Swiss nationality and if you have a non-EU/EEA nationality.' Fee overview 2026-2027: 'International Business € 13,200'. English: 'Academic IELTS: 6.0, TOEFL iBT: 80'.",
     "date_checked": "12 September 2026",
@@ -1100,7 +1100,7 @@
     "accreditation": "",
     "fee_year": "2026-2027",
     "application_fee": "EUR 100 handling fee for applicants with a non-EU/EEA curriculum diploma (refunded after you start at UM; IB/EB, UK and Swiss-educated applicants exempt)",
-    "deadline_iso": "2026-01-15",
+    "deadline_iso": "2027-01-15",
     "india_entry": "UM VWO-equivalence list (India): 'All India Senior School Certificate with marks ranging from A (A1, A2) to B1 in 5 academic subjects, issued by the CBSE'. Standard XII diplomas issued by STATE boards are NOT accepted. General Studies/PHE/Work Experience/SUPW do not count as academic subjects."
   },
   {
@@ -1132,7 +1132,7 @@
     "apply": "Studielink (opens 1 October) + UM MyApplication portal",
     "notes": "Sheet's programme name 'Economics' is wrong — the UM bachelor is 'Economics and Business Economics' (no plain 'Economics' bachelor exists; sheet URL /bachelor-economics 404s).",
     "verified_status": "Confirmed",
-    "corrected_value_if_any": "Sheet name 'Economics' wrong (real name: Economics and Business Economics; old URL dead). Fee estimate 14,500-16,000 replaced by actual EUR 13,200. Sheet's bare '1 April' deadline is right for non-EU only; EU is 1 May.",
+    "corrected_value_if_any": "Sheet name 'Economics' wrong (real name: Economics and Business Economics; old URL dead). Fee estimate 14,500-16,000 replaced by actual EUR 13,200. Sheet's bare '1 April' deadline is right for non-EU only; EU is 1 May. Sortable deadline rolled 2026-04-01 to 2027-04-01 by the automated check on 2026-12-11; the record states this deadline without a year, so it recurs. The day and month are unchanged.",
     "source_url_you_used": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/economics-and-business-economics/admission-requirements ; https://www.maastrichtuniversity.nl/file/overzicht-instellingstarieven-bachelors-en-masters-2026-270pdf ; https://maastrichtuniversity.nl/node/61518",
     "exact_quote": "'The bachelor's programme in Economics and Business Economics is a selective programme with selection by the educational institution. You will need to meet the International Classroom requirement in order to be considered for admission.' '1 April 2026, 23:59 CET — Ultimate deadline for completing the entire application process if you have a non-EU/EEA nationality.'",
     "date_checked": "12 September 2026",
@@ -1146,7 +1146,7 @@
     "accreditation": "",
     "fee_year": "2026-2027",
     "application_fee": "EUR 100 handling fee for non-EU/EEA curriculum diplomas (refunded after enrolment; IB/EB, UK, Swiss exempt)",
-    "deadline_iso": "2026-04-01",
+    "deadline_iso": "2027-04-01",
     "india_entry": "UM VWO-equivalence list (India): AISSC (CBSE) with marks A (A1, A2) to B1 in 5 academic subjects; state-board Standard XII NOT accepted; non-academic subjects (General Studies, PHE, SUPW etc.) do not count."
   },
   {
@@ -1178,7 +1178,7 @@
     "apply": "Studielink (choose Dutch 4501, English 4501_T1, or both) + UM MyApplication portal; all documents uploaded before 15 January",
     "notes": "Non-EU students must also meet UM study progress requirements. Placement offers must be accepted in Studielink within 14 days.",
     "verified_status": "Confirmed",
-    "corrected_value_if_any": "Sheet '1 April, verify numerus fixus' resolved: it IS numerus fixus (300 EN places) with a 15 January deadline for everyone. Fee estimate 14,500-16,000 replaced by actual EUR 13,200.",
+    "corrected_value_if_any": "Sheet '1 April, verify numerus fixus' resolved: it IS numerus fixus (300 EN places) with a 15 January deadline for everyone. Fee estimate 14,500-16,000 replaced by actual EUR 13,200. Sortable deadline rolled 2026-01-15 to 2027-01-15 by the automated check on 2026-12-11; the record states this deadline without a year, so it recurs. The day and month are unchanged.",
     "source_url_you_used": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/psychology/admission-requirements ; https://www.maastrichtuniversity.nl/file/overzicht-instellingstarieven-bachelors-en-masters-2026-270pdf",
     "exact_quote": "'The bachelor Psychology is a fixus programme with selection by the educational institution... Only a limited number of students can be admitted each year: for the academic year 2026-2027, 300 to the English programme and 300 to the Dutch programme.' '15 January 2026, 23:59 CET — Deadline for completing the entire application process for all applicants.'",
     "date_checked": "12 September 2026",
@@ -1192,7 +1192,7 @@
     "accreditation": "",
     "fee_year": "2026-2027",
     "application_fee": "EUR 100 handling fee for non-EU/EEA curriculum diplomas (refunded after enrolment)",
-    "deadline_iso": "2026-01-15",
+    "deadline_iso": "2027-01-15",
     "india_entry": "UM VWO-equivalence list (India): AISSC (CBSE) with marks A (A1, A2) to B1 in 5 academic subjects; state boards not accepted; non-academic subjects excluded."
   },
   {
@@ -1224,7 +1224,7 @@
     "apply": "Studielink (from 1 October) + UM MyApplication portal (all admission tasks by 15 January)",
     "notes": "English-taught confirmed: 'As English is the language of instruction in this study programme...'. Degree confirmed: 'You'll obtain a Bachelor of Laws (LLB) degree.'",
     "verified_status": "Confirmed",
-    "corrected_value_if_any": "Sheet deadline '1 April' is wrong — ELS is now numerus fixus with a 15 January deadline (700 places, unweighted lottery). English-taught claim confirmed correct. Fee estimate 14,500-16,000 replaced by actual EUR 13,200.",
+    "corrected_value_if_any": "Sheet deadline '1 April' is wrong — ELS is now numerus fixus with a 15 January deadline (700 places, unweighted lottery). English-taught claim confirmed correct. Fee estimate 14,500-16,000 replaced by actual EUR 13,200. Sortable deadline rolled 2026-01-15 to 2027-01-15 by the automated check on 2026-12-11; the record states this deadline without a year, so it recurs. The day and month are unchanged.",
     "source_url_you_used": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-law-school/admission-requirements ; https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-law-school ; https://www.maastrichtuniversity.nl/file/overzicht-instellingstarieven-bachelors-en-masters-2026-270pdf",
     "exact_quote": "'Please note that due to high popularity, the European Law School has transitioned to a numerus fixus programme... We offer 700 places in total... Admission will be determined by an unweighted lottery system.' 'To start in September, apply by 15 January.' Fee overview 2026-2027: 'European Law School € 13,200'.",
     "date_checked": "12 September 2026",
@@ -1238,7 +1238,7 @@
     "accreditation": "",
     "fee_year": "2026-2027",
     "application_fee": "EUR 100 handling fee for non-EU/EEA curriculum diplomas (refunded after enrolment)",
-    "deadline_iso": "2026-01-15",
+    "deadline_iso": "2027-01-15",
     "india_entry": "UM VWO-equivalence list (India): AISSC (CBSE) with marks A (A1, A2) to B1 in 5 academic subjects; state-board Standard XII NOT accepted."
   }
 ]
